@@ -1,4 +1,4 @@
-== Come Lets study how to reapir our systemfiles!!!
+== Come Lets study how to reapir our Linux Systemfiles!!!
 
 === *Command Name Fsck:
              fsck stands for "file system consistency check". On most systems, fsck is run at boot time if certain conditions are detected. Usually, these conditions are:
