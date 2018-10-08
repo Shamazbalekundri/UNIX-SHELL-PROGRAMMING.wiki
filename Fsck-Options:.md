@@ -5,4 +5,4 @@ The options can be categorized into two types :
 
 * ## -r:
     When checking all filesystems with the -A flag, skip the root filesystem. This is useful in case the root filesystem has already been mounted read-write.
-     * **Syntax:fsck -l dev/sda2/**
+     * **Syntax:fsck -r dev/sda2/**
